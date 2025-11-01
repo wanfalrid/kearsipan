@@ -1,0 +1,21 @@
+/* Users Page Styles */
+
+.users-page {
+  max-width: 1400px;
+}
+
+.btn-warning {
+  background: #fef3c7;
+}
+
+.btn-warning:hover {
+  background: #fde68a;
+}
+
+.btn-success {
+  background: #d1fae5;
+}
+
+.btn-success:hover {
+  background: #a7f3d0;
+}

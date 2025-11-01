@@ -1,0 +1,13 @@
+/* Classifications Page Styles */
+
+.classifications-page {
+  max-width: 1400px;
+}
+
+.font-bold {
+  font-weight: 600;
+}
+
+.btn-edit:hover {
+  background: #fef3c7;
+}
